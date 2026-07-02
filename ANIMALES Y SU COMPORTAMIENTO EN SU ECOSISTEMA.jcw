@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>Los animales y sus ecosistemas forman una relaci&amp;#x00F3;n intr&amp;#x00ED;nseca e interdependiente, donde el entorno f&amp;#x00ED;sico y biol&amp;#x00F3;gico proporciona los recursos esenciales para la supervivencia de las especies, incluyendo alimento, agua, refugio y oportunidades de reproducci&amp;#x00F3;n. A su vez, los animales desempe&amp;#x00F1;an roles cruciales dentro de sus ecosistemas a trav&amp;#x00E9;s de sus interacciones, como la polinizaci&amp;#x00F3;n, la dispersi&amp;#x00F3;n de semillas, la regulaci&amp;#x00F3;n de las poblaciones de presas, el ciclo de nutrientes y la modificaci&amp;#x00F3;n del h&amp;#x00E1;bitat. Esta compleja red de interacciones mantiene el equilibrio y la salud del ecosistema, asegurando la biodiversidad y la resiliencia frente a las perturbaciones. La p&amp;#x00E9;rdida o degradaci&amp;#x00F3;n de los ecosistemas tiene consecuencias directas y negativas para las poblaciones animales, mientras que la conservaci&amp;#x00F3;n de los h&amp;#x00E1;bitats es fundamental para garantizar la supervivencia y el bienestar de la fauna en todo el planeta.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>Los animales y sus ecosistemas forman una relaci&amp;#x00F3;n intr&amp;#x00ED;nseca e interdependiente, donde el entorno f&amp;#x00ED;sico y biol&amp;#x00F3;gico proporciona los recursos esenciales para la supervivencia de las especies, incluyendo alimento, agua, refugio y oportunidades de reproducci&amp;#x00F3;n. A su vez, los animales desempe&amp;#x00F1;an roles cruciales dentro de sus ecosistemas a trav&amp;#x00E9;s de sus interacciones, como la polinizaci&amp;#x00F3;n, la dispersi&amp;#x00F3;n de semillas, la regulaci&amp;#x00F3;n de las poblaciones de presas, el ciclo de nutrientes y la modificaci&amp;#x00F3;n del h&amp;#x00E1;bitat. Esta compleja red de interacciones mantiene el equilibrio y la salud del ecosistema, asegurando la biodiversidad y la resiliencia frente a las perturbaciones. La p&amp;#x00E9;rdida o degradaci&amp;#x00F3;n de los ecosistemas tiene consecuencias directas y negativas para las poblaciones animales, mientras que la conservaci&amp;#x00F3;n de los h&amp;#x00E1;bitats es fundamental para garantizar la supervivencia y el bienestar de la fauna en todo el planeta.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>A</cell><cell>N</cell><cell>G</cell><cell>R</cell><cell>E</cell><cell>J</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>J</cell><cell></cell><cell></cell></row><row><cell></cell><cell>C</cell><cell>I</cell><cell>E</cell><cell>R</cell><cell>V</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell>G</cell><cell>U</cell><cell>I</cell><cell>L</cell><cell>A</cell></row><row><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>R</cell><cell>A</cell><cell>T</cell><cell>A</cell><cell></cell><cell></cell><cell>Z</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell></row><row><cell></cell><cell>S</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>H</cell><cell>O</cell><cell>R</cell><cell>M</cell><cell>I</cell><cell>G</cell><cell>A</cell><cell></cell><cell></cell></row><row><cell>C</cell><cell>E</cell><cell>B</cell><cell>R</cell><cell>A</cell><cell></cell><cell>L</cell><cell>E</cell><cell>O</cell><cell>N</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell></row><row><cell></cell><cell>R</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell>U</cell><cell>R</cell><cell>C</cell><cell>I</cell><cell>E</cell><cell>L</cell><cell>A</cell><cell>G</cell><cell>O</cell></row><row><cell></cell><cell>P</cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>R</cell><cell>A</cell><cell>N</cell><cell>A</cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>U</cell><cell></cell></row><row><cell></cell><cell>I</cell><cell></cell><cell>L</cell><cell></cell><cell>M</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell></cell><cell>&amp;#x00D1;</cell><cell></cell><cell></cell><cell>H</cell><cell></cell><cell></cell><cell>O</cell><cell>S</cell><cell>O</cell></row><row><cell></cell><cell>E</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell>V</cell><cell>E</cell><cell>S</cell><cell>T</cell><cell>R</cell><cell>U</cell><cell>Z</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell></row><row><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>J</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>D</cell><cell>E</cell><cell>L</cell><cell>F</cell><cell>I</cell><cell>N</cell><cell></cell></row><row><cell></cell><cell>T</cell><cell>E</cell><cell>R</cell><cell>M</cell><cell>I</cell><cell>T</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell></row><row><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>H</cell><cell>A</cell><cell>C</cell><cell>A</cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>B</cell><cell>U</cell><cell>H</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell>C</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>T</cell><cell></cell><cell>L</cell><cell>O</cell><cell>B</cell><cell>O</cell><cell></cell><cell>A</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell>A</cell><cell>P</cell><cell>A</cell><cell>C</cell><cell>H</cell><cell>E</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>S</cell></row><row><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>J</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>R</cell><cell></cell><cell>T</cell></row><row><cell></cell><cell></cell><cell>A</cell><cell>R</cell><cell>D</cell><cell>I</cell><cell>L</cell><cell>L</cell><cell>A</cell><cell></cell><cell>O</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell>E</cell><cell>R</cell><cell>I</cell><cell>Z</cell><cell>O</cell></row><row><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>O</cell><cell></cell><cell>R</cell></row><row><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>R</cell><cell>I</cell><cell>N</cell><cell>O</cell><cell>C</cell><cell>E</cell><cell>R</cell><cell>O</cell><cell>N</cell><cell>T</cell><cell>E</cell><cell></cell><cell>N</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>CANGREJO</word><def>Carro&amp;#x00F1;ero y depredador que juega un papel en el ciclo de nutrientes y las redes alimentarias costeras marinas.C</def></item><item><word>CIERVO</word><def>Herb&amp;#x00ED;voro que pasta y ramonea, afectando la composici&amp;#x00F3;n de la vegetaci&amp;#x00F3;n forestal.C</def></item><item><word>AGUILA</word><def>Depredadora &amp;#x00E1;pice en muchos ecosistemas terrestres, regulando las poblaciones de aves y mam&amp;#x00ED;feros. A</def></item><item><word>RATA</word><def>Omn&amp;#x00ED;vora adaptable que puede afectar la vegetaci&amp;#x00F3;n y las poblaciones de otros animales. R</def></item><item><word>HORMIGA</word><def>Descomponedora, depredadora y dispersora de semillas en diversos ecosistemas terrestres. H</def></item><item><word>CEBRA</word><def>Herb&amp;#x00ED;voro que pastorea en las praderas, influyendo en la vegetaci&amp;#x00F3;n y sirviendo de alimento a los depredadores. C</def></item><item><word>LEON</word><def>Depredador &amp;#x00E1;pice que regula las poblaciones de herb&amp;#x00ED;voros en las sabanas africanas. L</def></item><item><word>MURCIELAGO</word><def>Polinizador de plantas, controlador de insectos y dispersor de semillas en diversos ecosistemas. M</def></item><item><word>RANA</word><def>Depredadora de insectos y otros peque&amp;#x00F1;os invertebrados, importante en las redes alimentarias acu&amp;#x00E1;ticas y terrestres. R</def></item><item><word>OSO</word><def>Omn&amp;#x00ED;voro que dispersa semillas, depreda y carro&amp;#x00F1;ea, teniendo un impacto significativo en su ecosistema. O</def></item><item><word>AVESTRUZ</word><def>Herb&amp;#x00ED;voro omn&amp;#x00ED;voro que dispersa semillas y sirve de alimento a los depredadores. A</def></item><item><word>DELFIN</word><def>Depredador marino que regula las poblaciones de peces y calamares. D</def></item><item><word>TERMITA</word><def>Descomponedora de madera que juega un papel importante en el ciclo de nutrientes en muchos ecosistemas. T</def></item><item><word>CHACAL</word><def>Oportunista que se alimenta de peque&amp;#x00F1;os animales y carro&amp;#x00F1;a, contribuyendo al ciclo de nutrientes.C</def></item><item><word>BUHO</word><def>Depredador nocturno que controla las poblaciones de roedores y otros peque&amp;#x00F1;os vertebrados. B</def></item><item><word>LOBO</word><def>Depredador social que regula las poblaciones de grandes herb&amp;#x00ED;voros en ecosistemas templados y &amp;#x00E1;rticos. L</def></item><item><word>MAPACHE</word><def>Omn&amp;#x00ED;voro adaptable que se alimenta de una variedad de alimentos, desempe&amp;#x00F1;ando un papel en la dispersi&amp;#x00F3;n de semillas y el control de plagas. M</def></item><item><word>ARDILLA</word><def>Herb&amp;#x00ED;vora que dispersa semillas y se alimenta de frutos secos y semillas. A</def></item><item><word>ERIZO</word><def>Herb&amp;#x00ED;voro que puede influir en las poblaciones de algas en los arrecifes de coral y lechos marinos. E</def></item><item><word>RINOCERONTE</word><def>Herb&amp;#x00ED;voro que pasta y ramonea, afectando el crecimiento de las plantas y creando claros. R</def></item><item><word>CORAL</word><def>Forma arrecifes que proporcionan h&amp;#x00E1;bitat y alimento para una gran diversidad de vida marina.C</def></item><item><word>JIRAFA</word><def>Herb&amp;#x00ED;voro que se alimenta de las hojas de los &amp;#x00E1;rboles altos, ayudando a mantener la estructura del bosque. J</def></item><item><word>ESTRELLA</word><def>Depredadora que puede controlar las poblaciones de erizos de mar y otros invertebrados. E</def></item><item><word>ZORRO</word><def>Depredador adaptable que se alimenta de una variedad de peque&amp;#x00F1;os animales y frutas. Z</def></item><item><word>SERPIENTE</word><def>Depredadora de roedores y otros animales peque&amp;#x00F1;os, controlando sus poblaciones. S</def></item><item><word>GUSANO</word><def>Descomponedor que airea el suelo y recicla nutrientes, mejorando la salud del ecosistema terrestre G</def></item><item><word>ABEJA</word><def>Polinizadora crucial de muchas plantas, esencial para la reproducci&amp;#x00F3;n vegetal y la producci&amp;#x00F3;n de alimentos. A</def></item><item><word>MARIPOSA</word><def>Polinizadora de flores y fuente de alimento para aves y otros animales. M</def></item><item><word>&amp;#x00D1;U</word><def>Herb&amp;#x00ED;voro migratorio que influye en la vegetaci&amp;#x00F3;n y sustenta a numerosos depredadores. &amp;#x00D1;</def></item><item><word>HIENA</word><def>Carro&amp;#x00F1;era y depredadora que ayuda a reciclar nutrientes y controla las poblaciones de presas. H</def></item><item><word>CONEJO</word><def>Herb&amp;#x00ED;voro que influye en la vegetaci&amp;#x00F3;n y sirve de alimento a muchos depredadores. C</def></item><item><word>GORRION</word><def>Ave omn&amp;#x00ED;vora que se alimenta de semillas e insectos, dispersando semillas y controlando plagas.G</def></item><item><word>CASTOR</word><def>Ingeniero del ecosistema que construye represas, creando humedales y alterando los cursos de agua. C</def></item><item><word>BALLENA</word><def>Se alimenta de krill o peces peque&amp;#x00F1;os, influyendo en las poblaciones de sus presas y contribuyendo al ciclo de nutrientes. B</def></item><item><word>TIBURON</word><def>Depredador &amp;#x00E1;pice en muchos ecosistemas marinos, manteniendo el equilibrio de las poblaciones de peces. T</def></item><item><word>RATON</word><def>Herb&amp;#x00ED;voro que sirve de alimento a muchos depredadores y puede influir en la vegetaci&amp;#x00F3;n. R</def></item><item><word>PECES</word><def>Herb&amp;#x00ED;voross, carn&amp;#x00ED;voros u omn&amp;#x00ED;voros que forma parte de complejas redes alimentarias acu&amp;#x00E1;ticas. P</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>LISTADO DE ANIMALES Y SU COMPORTAMIENTO EN SU ECOSISTEMA</exercise-subtitle>
+<instructions>LEE EL ENUNCIADO Y COMPLETA LA LETRA DE UN ANIMAL SOBRE SU ACTIVIDAD</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTAJE ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOS</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>1</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#80ffff</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#000040</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

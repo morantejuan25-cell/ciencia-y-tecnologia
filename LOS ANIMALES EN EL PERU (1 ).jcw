@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>Per&amp;#x00FA; alberga una biodiversidad asombrosa, pero lamentablemente, muchas de sus especies se encuentran en grave peligro de extinci&amp;#x00F3;n. La destrucci&amp;#x00F3;n de sus h&amp;#x00E1;bitats naturales debido a la deforestaci&amp;#x00F3;n, la expansi&amp;#x00F3;n agr&amp;#x00ED;cola y la miner&amp;#x00ED;a ilegal son las principales amenazas. La caza furtiva y el comercio ilegal de animales tambi&amp;#x00E9;n contribuyen significativamente a esta crisis.Entre los animales en situaci&amp;#x00F3;n cr&amp;#x00ED;tica se encuentran el majestuoso c&amp;#x00F3;ndor andino, el emblem&amp;#x00E1;tico oso de anteojos, el escurridizo mono choro de cola amarilla y la singular pava aliblanca. Especies acu&amp;#x00E1;ticas como el cocodrilo de Tumbes y la rana gigante del Titicaca tambi&amp;#x00E9;n enfrentan un futuro incierto.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>Per&amp;#x00FA; alberga una biodiversidad asombrosa, pero lamentablemente, muchas de sus especies se encuentran en grave peligro de extinci&amp;#x00F3;n. La destrucci&amp;#x00F3;n de sus h&amp;#x00E1;bitats naturales debido a la deforestaci&amp;#x00F3;n, la expansi&amp;#x00F3;n agr&amp;#x00ED;cola y la miner&amp;#x00ED;a ilegal son las principales amenazas. La caza furtiva y el comercio ilegal de animales tambi&amp;#x00E9;n contribuyen significativamente a esta crisis.Entre los animales en situaci&amp;#x00F3;n cr&amp;#x00ED;tica se encuentran el majestuoso c&amp;#x00F3;ndor andino, el emblem&amp;#x00E1;tico oso de anteojos, el escurridizo mono choro de cola amarilla y la singular pava aliblanca. Especies acu&amp;#x00E1;ticas como el cocodrilo de Tumbes y la rana gigante del Titicaca tambi&amp;#x00E9;n enfrentan un futuro incierto.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell>M</cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>J</cell><cell>U</cell><cell>R</cell><cell>E</cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>O</cell><cell></cell><cell>G</cell><cell>A</cell><cell>T</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>N</cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>R</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell></row><row><cell>C</cell><cell>O</cell><cell>R</cell><cell>T</cell><cell>A</cell><cell>R</cell><cell>R</cell><cell>A</cell><cell>M</cell><cell>A</cell><cell></cell><cell>M</cell><cell>A</cell><cell>N</cell><cell>A</cell><cell>T</cell><cell>I</cell><cell></cell><cell></cell><cell></cell></row><row><cell>H</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell>N</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell></cell></row><row><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>M</cell><cell>E</cell><cell>R</cell><cell>L</cell><cell>U</cell><cell>Z</cell><cell>A</cell><cell></cell><cell>A</cell><cell>T</cell><cell>U</cell><cell>N</cell><cell></cell><cell></cell></row><row><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell></row><row><cell>C</cell><cell>O</cell><cell>J</cell><cell>I</cell><cell>N</cell><cell>O</cell><cell>V</cell><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell>T</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell></row><row><cell>H</cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>A</cell><cell>B</cell><cell>A</cell><cell>L</cell><cell>L</cell><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell></row><row><cell>I</cell><cell></cell><cell>G</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>J</cell></row><row><cell>L</cell><cell></cell><cell>U</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell>I</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell></cell><cell>A</cell></row><row><cell>L</cell><cell></cell><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>O</cell><cell>N</cell><cell>D</cell><cell>O</cell><cell>R</cell><cell></cell><cell></cell><cell>G</cell></row><row><cell>A</cell><cell>N</cell><cell>C</cell><cell>H</cell><cell>O</cell><cell>V</cell><cell>E</cell><cell>T</cell><cell>A</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>U</cell></row><row><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>A</cell></row><row><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell>A</cell><cell>L</cell><cell>L</cell><cell>I</cell><cell>T</cell><cell>O</cell><cell></cell><cell></cell><cell>T</cell><cell>A</cell><cell>P</cell><cell>I</cell><cell>R</cell></row><row><cell></cell><cell>R</cell><cell>A</cell><cell>Y</cell><cell>A</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell>S</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>Y</cell><cell></cell><cell></cell><cell>T</cell><cell>A</cell><cell>R</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell>Y</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>L</cell><cell>O</cell><cell>B</cell><cell>O</cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>O</cell><cell>L</cell><cell>I</cell><cell>B</cell><cell>R</cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>JUREL</word><def>Pez com&amp;#x00FA;n es el LUJER</def></item><item><word>GATO</word><def>Es andino y solitario GOTA</def></item><item><word>CORTARRAMA</word><def>Es un ave de la costa TAMARRACOR</def></item><item><word>MANATI</word><def>Vive en el r&amp;#x00ED;o amazonas es el NATIMA</def></item><item><word>MERLUZA</word><def>Es un pez de carne delicioso y suave blanca es la ZALUMER</def></item><item><word>ATUN</word><def>Pez grande y industrial sus aletas es de color amarillo NUTA</def></item><item><word>COJINOVA</word><def>Es un pez VACOJINO</def></item><item><word>CABALLA</word><def>Es un pez de la costa BALLACA</def></item><item><word>CONDOR</word><def>Es una ave carro&amp;#x00F1;ero de la zona andina DONCOR</def></item><item><word>ANCHOVETA</word><def>Pez rico y nutritivo abunda en su &amp;#x00E9;poca es la CHOANTAVE</def></item><item><word>GALLITO</word><def>Conocido por sus crestar y alas vive en las rocas es un LIGATOL</def></item><item><word>TAPIR</word><def>Es un mam&amp;#x00ED;fero de la selva PITAR</def></item><item><word>RAYA</word><def>Es un animal marino YARA</def></item><item><word>OSO</word><def>Es conocido por sus anteojos</def></item><item><word>TARICAYA</word><def>Habita el la selva baja es un ave CATARIYA</def></item><item><word>LOBO</word><def>En un mam&amp;#x00ED;fero marino OBOL</def></item><item><word>COLIBRI</word><def>Es el p&amp;#x00E1;jaro m&amp;#x00E1;s peque&amp;#x00F1;o LICOBRI</def></item><item><word>MONO</word><def>Animal com&amp;#x00FA;n de la selva NOMO</def></item><item><word>PAVA</word><def>Es aliblanca VAPA</def></item><item><word>ESPADA</word><def>Pez muy peligroso y no com&amp;#x00FA;n PAESDA</def></item><item><word>BALLENA</word><def>Le dicen NABALLE jorobada</def></item><item><word>RANA</word><def>Es un batracio gigante ANRA</def></item><item><word>TIBURON</word><def>El el pez mas peligroso del mar BUTIRON</def></item><item><word>CHINCHILLA</word><def>Es un roedor valioso sus pelaje es la LLACHINCHI</def></item><item><word>PINGUINO</word><def>Le dice p&amp;#x00E1;jaro ni&amp;#x00F1;o o humbold  NOPINGUI</def></item><item><word>DELFIN</word><def>Mam&amp;#x00ED;feros marinos oscuro, hocico corto o nariz de botella es el ELFIND</def></item><item><word>TARUCA</word><def>Es una familia de los venados andinos, se llama RUTACA</def></item><item><word>GUACAMAYO</word><def>Es ave de la selva mayor tama&amp;#x00F1;o que el loro es el MAGUAYOCA</def></item><item><word>JAGUAR</word><def>Habita en la selva baja es el ARGUJA</def></item><item><word>BONITO</word><def>Pez com&amp;#x00FA;n en todo el mar es el TOBONI</def></item><item><word>LENGUADO</word><def>Vive sobre las profundidades del mar. arenas es el GUALENDO</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>RECONOCE LOS ANIMALES EN EL PER&amp;#x00DA;</exercise-subtitle>
+<instructions>ORDENA LAS LETRAS Y S&amp;#x00CD;LABAS Y ENCUENTRA EL NOMBRE DE UN ANIMAL EN EL PER&amp;#x00DA;</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTAJES ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#8080ff</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#ff0000</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>Los seres vivos, entidades fundamentales de nuestro planeta, se distinguen por su intr&amp;#x00ED;nseca capacidad de interactuar din&amp;#x00E1;micamente con su entorno. A trav&amp;#x00E9;s de procesos metab&amp;#x00F3;licos complejos, extraen energ&amp;#x00ED;a y nutrientes, manteniendo una organizaci&amp;#x00F3;n interna sofisticada. La reproducci&amp;#x00F3;n, ya sea sexual o asexual, asegura la continuidad de las especies, transmitiendo informaci&amp;#x00F3;n gen&amp;#x00E9;tica que permite la adaptaci&amp;#x00F3;n y evoluci&amp;#x00F3;n a lo largo del tiempo. Su sensibilidad a est&amp;#x00ED;mulos y la capacidad de responder a ellos demuestran una conexi&amp;#x00F3;n activa con el mundo que los rodea. En esencia, los seres vivos son sistemas autoorganizados y din&amp;#x00E1;micos que exhiben las propiedades de crecimiento, desarrollo, metabolismo, reproducci&amp;#x00F3;n, respuesta a est&amp;#x00ED;mulos y adaptaci&amp;#x00F3;n, lo que los diferencia fundamentalmente de la materia inerte.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>Los seres vivos, entidades fundamentales de nuestro planeta, se distinguen por su intr&amp;#x00ED;nseca capacidad de interactuar din&amp;#x00E1;micamente con su entorno. A trav&amp;#x00E9;s de procesos metab&amp;#x00F3;licos complejos, extraen energ&amp;#x00ED;a y nutrientes, manteniendo una organizaci&amp;#x00F3;n interna sofisticada. La reproducci&amp;#x00F3;n, ya sea sexual o asexual, asegura la continuidad de las especies, transmitiendo informaci&amp;#x00F3;n gen&amp;#x00E9;tica que permite la adaptaci&amp;#x00F3;n y evoluci&amp;#x00F3;n a lo largo del tiempo. Su sensibilidad a est&amp;#x00ED;mulos y la capacidad de responder a ellos demuestran una conexi&amp;#x00F3;n activa con el mundo que los rodea. En esencia, los seres vivos son sistemas autoorganizados y din&amp;#x00E1;micos que exhiben las propiedades de crecimiento, desarrollo, metabolismo, reproducci&amp;#x00F3;n, respuesta a est&amp;#x00ED;mulos y adaptaci&amp;#x00F3;n, lo que los diferencia fundamentalmente de la materia inerte.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell></cell><cell>H</cell><cell>A</cell><cell>B</cell><cell>I</cell><cell>T</cell><cell>A</cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell></row><row><cell>E</cell><cell>S</cell><cell>P</cell><cell>E</cell><cell>C</cell><cell>I</cell><cell>E</cell><cell>S</cell><cell></cell><cell>C</cell><cell>E</cell><cell>L</cell><cell>U</cell><cell>L</cell><cell>A</cell><cell>S</cell><cell></cell><cell>X</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell></row><row><cell>V</cell><cell>A</cell><cell>R</cell><cell>I</cell><cell>E</cell><cell>D</cell><cell>A</cell><cell>D</cell><cell></cell><cell>C</cell><cell>E</cell><cell>L</cell><cell>U</cell><cell>L</cell><cell>A</cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell></row><row><cell></cell><cell>O</cell><cell></cell><cell>S</cell><cell>I</cell><cell>M</cell><cell>B</cell><cell>I</cell><cell>O</cell><cell>S</cell><cell>I</cell><cell>S</cell><cell></cell><cell>C</cell><cell>A</cell><cell>D</cell><cell>E</cell><cell>N</cell><cell>A</cell><cell>S</cell></row><row><cell></cell><cell>X</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>U</cell></row><row><cell>V</cell><cell>I</cell><cell>R</cell><cell>U</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>A</cell><cell>N</cell><cell>I</cell><cell>M</cell><cell>A</cell><cell>L</cell><cell>E</cell><cell>S</cell><cell></cell><cell>P</cell></row><row><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell></row><row><cell>S</cell><cell>E</cell><cell>R</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell><cell>M</cell><cell>E</cell><cell>T</cell><cell>A</cell><cell>B</cell><cell>O</cell><cell>L</cell><cell>I</cell><cell>S</cell><cell>M</cell><cell>O</cell><cell></cell><cell>R</cell></row><row><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>J</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell></row><row><cell></cell><cell>O</cell><cell>R</cell><cell>G</cell><cell>A</cell><cell>N</cell><cell>I</cell><cell>Z</cell><cell>A</cell><cell></cell><cell>E</cell><cell>N</cell><cell>T</cell><cell>O</cell><cell>R</cell><cell>N</cell><cell>O</cell><cell></cell><cell></cell><cell>I</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell></row><row><cell></cell><cell>F</cell><cell></cell><cell></cell><cell>P</cell><cell>R</cell><cell>O</cell><cell>C</cell><cell>E</cell><cell>S</cell><cell>O</cell><cell></cell><cell>A</cell><cell>M</cell><cell>B</cell><cell>I</cell><cell>E</cell><cell>N</cell><cell>T</cell><cell>E</cell></row><row><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell></row><row><cell>E</cell><cell>S</cell><cell>T</cell><cell>U</cell><cell>D</cell><cell>I</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell></row><row><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell>C</cell><cell>I</cell><cell>C</cell><cell>L</cell><cell>O</cell><cell></cell><cell></cell><cell>I</cell></row><row><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell></row><row><cell>H</cell><cell>O</cell><cell>N</cell><cell>G</cell><cell>O</cell><cell>S</cell><cell></cell><cell></cell><cell>P</cell><cell>L</cell><cell>A</cell><cell>N</cell><cell>T</cell><cell>A</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>HABITAT</word><def>La adaptaci&amp;#x00F3;n permite a los seres vivos sobrevivir y reproducirse en su h............. </def></item><item><word>ESPECIES</word><def>La reproducci&amp;#x00F3;n asegura la continuidad de las e......... a trav&amp;#x00E9;s de las generaciones. </def></item><item><word>CELULAS</word><def>El crecimiento es un aumento en el tama&amp;#x00F1;o o n&amp;#x00FA;mero de c........... de un organismo. </def></item><item><word>VARIEDAD</word><def>La biodiversidad es la v............ de vida en la Tierra, esencial para la estabilidad de los ecosistemas. </def></item><item><word>CELULA</word><def>La c............ es la unidad b&amp;#x00E1;sica de la vida. </def></item><item><word>SIMBIOSIS</word><def>La s............ es la interacci&amp;#x00F3;n cercana y a menudo duradera entre diferentes especies</def></item><item><word>CADENAS</word><def>Los seres vivos cumplen roles espec&amp;#x00ED;ficos en las c........... y redes tr&amp;#x00F3;ficas. </def></item><item><word>VIRUS</word><def>Los v........, aunque no considerados estrictamente seres vivos, interact&amp;#x00FA;an &amp;#x00ED;ntimamente con ellos. </def></item><item><word>ANIMALES</word><def>Los a........... son seres vivos heter&amp;#x00F3;trofos que obtienen energ&amp;#x00ED;a al consumir otros organismos. </def></item><item><word>SERES</word><def>Todos los s......... vivos comparten un ancestro com&amp;#x00FA;n en alg&amp;#x00FA;n punto de la historia evolutiva. </def></item><item><word>METABOLISMO</word><def>La excreci&amp;#x00F3;n es la eliminaci&amp;#x00F3;n de los productos de desecho del m.............. </def></item><item><word>ORGANIZA</word><def>La clasificaci&amp;#x00F3;n taxon&amp;#x00F3;mica o........... a los seres vivos en categor&amp;#x00ED;as jer&amp;#x00E1;rquicas. </def></item><item><word>ENTORNO</word><def>Los seres vivos responden a est&amp;#x00ED;mulos de su e............. </def></item><item><word>PROCESO</word><def>La evoluci&amp;#x00F3;n es el p......... de cambio en las poblaciones de seres vivos a lo largo del tiempo</def></item><item><word>AMBIENTE</word><def>La homeostasis es la capacidad de mantener un a........... interno estable. </def></item><item><word>ESTUDIO</word><def>El e............ de los seres vivos nos permite comprender mejor el mundo que habitamos.</def></item><item><word>CICLO</word><def>El desarrollo implica cambios a lo largo del c........ de vida de un ser vivo. </def></item><item><word>HONGOS</word><def>Los h........... son un reino de seres vivos con caracter&amp;#x00ED;sticas &amp;#x00FA;nicas, diferentes de plantas y animales. </def></item><item><word>PLANTAS</word><def>Las p............ son seres vivos aut&amp;#x00F3;trofos que producen su propio alimento mediante la fotos&amp;#x00ED;ntesis. </def></item><item><word>BACTERIAS</word><def>Las b........... y arqueas son microorganismos procariotas fundamentales para los ecosistemas. </def></item><item><word>GENETICA</word><def>El ADN es la mol&amp;#x00E9;cula fundamental que porta la informaci&amp;#x00F3;n g........... en la mayor&amp;#x00ED;a de los seres vivos. </def></item><item><word>EXTERNOS</word><def>La irritabilidad es la capacidad de responder a est&amp;#x00ED;mulos e.............. </def></item><item><word>COMPLEJA</word><def>La organizaci&amp;#x00F3;n c.............. es una caracter&amp;#x00ED;stica fundamental de los seres vivos. </def></item><item><word>OXIGENO</word><def>La respiraci&amp;#x00F3;n es el proceso por el cual los seres vivos obtienen o............ y liberan di&amp;#x00F3;xido de carbono (en muchos casos). </def></item><item><word>SUPERVIVENCIA</word><def>La interacci&amp;#x00F3;n con el entorno es crucial para la s............ de cualquier ser vivo. </def></item><item><word>ENERGIA</word><def>Los seres vivos requieren e.......... para llevar a cabo sus funciones vitales. </def></item><item><word>ECOLOGIA</word><def>La e........... es la rama de la biolog&amp;#x00ED;a que estudia las interacciones entre los seres vivos y su ambiente. </def></item><item><word>FISICO</word><def>Los ecosistemas son comunidades de seres vivos que interact&amp;#x00FA;an entre s&amp;#x00ED; y con su entorno f............ </def></item><item><word>VIDA</word><def>La v........... se manifiesta en una asombrosa diversidad de formas y tama&amp;#x00F1;os. </def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>LOS SERES VIVOS </exercise-subtitle>
+<instructions>LEE Y COMPLETA LA PABRA EN LOS CONCEPTOS DE SERES VIVOS</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTAJE ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#ffff80</page-bg-color>
+<title-color>#400000</title-color>
+<ex-bg-color>#80ffff</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#ff0000</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

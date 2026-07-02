@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>CONOCE LAS DESTACADAS AVES DE LA TIERRA DEL</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>CONOCE LAS DESTACADAS AVES DE LA TIERRA DEL</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell>P</cell><cell></cell><cell>P</cell><cell>I</cell><cell>N</cell><cell>G</cell><cell>U</cell><cell>I</cell><cell>N</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell></row><row><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell>B</cell></row><row><cell>L</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>A</cell><cell>N</cell><cell>A</cell><cell>R</cell><cell>I</cell><cell>O</cell><cell></cell><cell>U</cell></row><row><cell>O</cell><cell></cell><cell>I</cell><cell></cell><cell>P</cell><cell>A</cell><cell>P</cell><cell>A</cell><cell>G</cell><cell>A</cell><cell>Y</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>H</cell></row><row><cell>M</cell><cell></cell><cell>H</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell>A</cell><cell>L</cell><cell>L</cell><cell>O</cell></row><row><cell>A</cell><cell>G</cell><cell>U</cell><cell>I</cell><cell>L</cell><cell>A</cell><cell></cell><cell></cell><cell>G</cell><cell>A</cell><cell>V</cell><cell>I</cell><cell>O</cell><cell>T</cell><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>A</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>C</cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell>U</cell><cell>R</cell><cell>R</cell><cell>A</cell><cell>C</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>G</cell><cell>U</cell><cell>A</cell><cell>C</cell><cell>A</cell><cell>M</cell><cell>A</cell><cell>Y</cell><cell>O</cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell></row><row><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell></row><row><cell>L</cell><cell></cell><cell></cell><cell>C</cell><cell>O</cell><cell>D</cell><cell>O</cell><cell>R</cell><cell>N</cell><cell>I</cell><cell>Z</cell><cell></cell><cell>B</cell><cell>U</cell><cell>I</cell><cell>T</cell><cell>R</cell><cell>E</cell><cell></cell><cell></cell></row><row><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>Z</cell><cell></cell><cell></cell><cell>T</cell></row><row><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>I</cell><cell>G</cell><cell>U</cell><cell>E</cell><cell>&amp;#x00D1;</cell><cell>A</cell><cell></cell><cell>I</cell><cell></cell><cell>&amp;#x00D1;</cell><cell>A</cell><cell>N</cell><cell>D</cell><cell>U</cell></row><row><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell></row><row><cell>A</cell><cell>V</cell><cell>E</cell><cell>S</cell><cell>T</cell><cell>R</cell><cell>U</cell><cell>Z</cell><cell></cell><cell></cell><cell>C</cell><cell>U</cell><cell>E</cell><cell>R</cell><cell>V</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>A</cell></row><row><cell>Z</cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell></row><row><cell>O</cell><cell></cell><cell>U</cell><cell></cell><cell>G</cell><cell>O</cell><cell>R</cell><cell>R</cell><cell>I</cell><cell>O</cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>F</cell><cell>L</cell><cell>A</cell><cell>M</cell><cell>E</cell><cell>N</cell><cell>C</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>R</cell><cell>U</cell><cell>I</cell><cell>S</cell><cell>E</cell><cell>&amp;#x00D1;</cell><cell>O</cell><cell>R</cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>PINGUINO</word><def>&amp;#x003C;img src=&quot;../../Im&amp;#x00E1;genes/pinguino.jpg&quot; alt=&quot;pinguino.jpg&quot; title=&quot;pinguino&quot; width=&quot;20&quot; height=&quot;25&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; text-align: center;&quot;/&amp;#x003E;</def></item><item><word>CANARIO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/canario.png&quot; alt=&quot;canario.png&quot; title=&quot;canario&quot; width=&quot;218&quot; height=&quot;188&quot;/&amp;#x003E;</def></item><item><word>PAPAGAYO</word><def>&amp;#x003C;img src=&quot;papagayo 2.png&quot; alt=&quot;papagayo 2.png&quot; title=&quot;papagayo 2&quot; width=&quot;238&quot; height=&quot;227&quot; style=&quot;float: left;&quot;/&amp;#x003E;&amp;#x003C;img src=&quot;../IMAGENES 2025/papagayo 2.png&quot; alt=&quot;papagayo 2.png&quot; title=&quot;papagayo 2&quot; width=&quot;238&quot; height=&quot;227&quot;/&amp;#x003E;</def></item><item><word>GALLO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/gallo.png&quot; alt=&quot;gallo.png&quot; title=&quot;gallo&quot; width=&quot;248&quot; height=&quot;298&quot;/&amp;#x003E;</def></item><item><word>AGUILA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/aguila.png&quot; alt=&quot;aguila.png&quot; title=&quot;aguila&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>GAVIOTA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/gaviota.png&quot; alt=&quot;gaviota.png&quot; title=&quot;gaviota&quot; width=&quot;204&quot; height=&quot;223&quot;/&amp;#x003E;</def></item><item><word>URRACA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/urraca.jpg&quot; alt=&quot;urraca.jpg&quot; title=&quot;urraca&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>GUACAMAYO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/guacamayo.jpg&quot; alt=&quot;guacamayo.jpg&quot; title=&quot;guacamayo&quot; width=&quot;180&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>CODORNIZ</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/codorniz.png&quot; alt=&quot;codorniz.png&quot; title=&quot;codorniz&quot; width=&quot;100&quot; height=&quot;100&quot;/&amp;#x003E;</def></item><item><word>BUITRE</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/buitre.jpg&quot; alt=&quot;buitre.jpg&quot; title=&quot;buitre&quot; width=&quot;230&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>CIGUE&amp;#x00D1;A</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/cigue&amp;#x00F1;a.jpg&quot; alt=&quot;cigue&amp;#x00F1;a.jpg&quot; title=&quot;cigue&amp;#x00F1;a&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>&amp;#x00D1;ANDU</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/&amp;#x00F1;andu.png&quot; alt=&quot;&amp;#x00F1;andu.png&quot; title=&quot;&amp;#x00F1;andu&quot; width=&quot;286&quot; height=&quot;270&quot;/&amp;#x003E;</def></item><item><word>AVESTRUZ</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/avestruz.png&quot; alt=&quot;avestruz.png&quot; title=&quot;avestruz&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>CUERVO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/cuervo.png&quot; alt=&quot;cuervo.png&quot; title=&quot;cuervo&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>GORRION</word><def>&amp;#x003C;img src=&quot;gorrion.png&quot; alt=&quot;gorrion.png&quot; title=&quot;gorrion&quot; width=&quot;141&quot; height=&quot;153&quot;/&amp;#x003E;</def></item><item><word>FLAMENCO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/flamengo.png&quot; alt=&quot;flamengo.png&quot; title=&quot;flamengo&quot; width=&quot;185&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>RUISE&amp;#x00D1;OR</word><def>&amp;#x003C;img src=&quot;ruise&amp;#x00F1;or.png&quot; alt=&quot;ruise&amp;#x00F1;or.png&quot; title=&quot;ruise&amp;#x00F1;or&quot; width=&quot;150&quot; height=&quot;150&quot;/&amp;#x003E;</def></item><item><word>PALOMA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/paloma.png&quot; alt=&quot;paloma.png&quot; title=&quot;paloma&quot; width=&quot;193&quot; height=&quot;178&quot;/&amp;#x003E;</def></item><item><word>PARIHUANA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/parihuana.jpg&quot; alt=&quot;parihuana.jpg&quot; title=&quot;parihuana&quot; width=&quot;250&quot; height=&quot;250&quot;/&amp;#x003E;</def></item><item><word>FAISAN</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/faisan.jpg&quot; alt=&quot;faisan.jpg&quot; title=&quot;faisan&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>BUHO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/buho.png&quot; alt=&quot;buho.png&quot; title=&quot;buho&quot; width=&quot;180&quot; height=&quot;180&quot;/&amp;#x003E;</def></item><item><word>COLIBRI</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/colibri.jpg&quot; alt=&quot;colibri.jpg&quot; title=&quot;colibri&quot; width=&quot;120&quot; height=&quot;120&quot;/&amp;#x003E;</def></item><item><word>PELICANO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/pelicano.png&quot; alt=&quot;pelicano.png&quot; title=&quot;pelicano&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>PATO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/pato.png&quot; alt=&quot;pato.png&quot; title=&quot;pato&quot; width=&quot;180&quot; height=&quot;150&quot;/&amp;#x003E;</def></item><item><word>CUCULI</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/cuculi.jpg&quot; alt=&quot;cuculi.jpg&quot; title=&quot;cuculi&quot; width=&quot;120&quot; height=&quot;120&quot;/&amp;#x003E;</def></item><item><word>GALLINAZO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/gallinazo.jpg&quot; alt=&quot;gallinazo.jpg&quot; title=&quot;gallinazo&quot; width=&quot;150&quot; height=&quot;150&quot;/&amp;#x003E;</def></item><item><word>GARZA</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/garza.png&quot; alt=&quot;garza.png&quot; title=&quot;garza&quot; width=&quot;170&quot; height=&quot;180&quot;/&amp;#x003E;</def></item><item><word>TUCAN</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/tucan.png&quot; alt=&quot;tucan.png&quot; title=&quot;tucan&quot; width=&quot;191&quot; height=&quot;153&quot;/&amp;#x003E;</def></item><item><word>CORMORAN</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/cormoran.jpg&quot; alt=&quot;cormoran.jpg&quot; title=&quot;cormoran&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>EMU</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/emu.jpg&quot; alt=&quot;emu.jpg&quot; title=&quot;emu&quot; width=&quot;200&quot; height=&quot;200&quot;/&amp;#x003E;</def></item><item><word>CONDOR</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/condor.png&quot; alt=&quot;condor.png&quot; title=&quot;condor&quot; width=&quot;190&quot; height=&quot;190&quot;/&amp;#x003E;</def></item><item><word>CISNE</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/cisne.png&quot; alt=&quot;cisne.png&quot; title=&quot;cisne&quot; width=&quot;180&quot; height=&quot;180&quot;/&amp;#x003E;</def></item><item><word>PAVO</word><def>&amp;#x003C;img src=&quot;../IMAGENES 2025/pavo.png&quot; alt=&quot;pavo.png&quot; title=&quot;pavo&quot; width=&quot;170&quot; height=&quot;180&quot;/&amp;#x003E;</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>CONOCE LAS AVES COMUNES</exercise-subtitle>
+<instructions>ESCRIBE CORRECTAMENTE EL NOMBRE DEL AVE SEG&amp;#x00DA;N LA IMAGEN</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>TU PUNTAJE ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#ffff80</page-bg-color>
+<title-color>#400000</title-color>
+<ex-bg-color>#80ff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#0000a0</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#80ffff</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

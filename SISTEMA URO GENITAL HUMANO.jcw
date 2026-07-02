@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>El desarrollo del sistema urogenital es un modelo fascinante de la biolog&amp;#x00ED;a del desarrollo. La interacci&amp;#x00F3;n precisa de se&amp;#x00F1;ales gen&amp;#x00E9;ticas y ambientales, la comunicaci&amp;#x00F3;n intercelular y la diferenciaci&amp;#x00F3;n tisular son esenciales para la formaci&amp;#x00F3;n de un sistema funcional. La investigaci&amp;#x00F3;n continua en esta &amp;#x00E1;rea es crucial para comprender las causas de las malformaciones cong&amp;#x00E9;nitas y para desarrollar estrategias de diagn&amp;#x00F3;stico y tratamiento m&amp;#x00E1;s efectivas. Adem&amp;#x00E1;s, el estudio del desarrollo urogenital proporciona informaci&amp;#x00F3;n valiosa sobre la evoluci&amp;#x00F3;n de los sistemas reproductivos y excretores en los vertebrados. Considero que la comprensi&amp;#x00F3;n profunda de este proceso es fundamental para avanzar en la medicina reproductiva y la nefrolog&amp;#x00ED;a pedi&amp;#x00E1;trica.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>El desarrollo del sistema urogenital es un modelo fascinante de la biolog&amp;#x00ED;a del desarrollo. La interacci&amp;#x00F3;n precisa de se&amp;#x00F1;ales gen&amp;#x00E9;ticas y ambientales, la comunicaci&amp;#x00F3;n intercelular y la diferenciaci&amp;#x00F3;n tisular son esenciales para la formaci&amp;#x00F3;n de un sistema funcional. La investigaci&amp;#x00F3;n continua en esta &amp;#x00E1;rea es crucial para comprender las causas de las malformaciones cong&amp;#x00E9;nitas y para desarrollar estrategias de diagn&amp;#x00F3;stico y tratamiento m&amp;#x00E1;s efectivas. Adem&amp;#x00E1;s, el estudio del desarrollo urogenital proporciona informaci&amp;#x00F3;n valiosa sobre la evoluci&amp;#x00F3;n de los sistemas reproductivos y excretores en los vertebrados. Considero que la comprensi&amp;#x00F3;n profunda de este proceso es fundamental para avanzar en la medicina reproductiva y la nefrolog&amp;#x00ED;a pedi&amp;#x00E1;trica.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell>H</cell><cell>O</cell><cell>R</cell><cell>M</cell><cell>O</cell><cell>N</cell><cell>A</cell><cell>S</cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>S</cell><cell></cell><cell>&amp;#x00D1;</cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>X</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>E</cell><cell></cell><cell>O</cell><cell></cell><cell>V</cell><cell></cell><cell>P</cell><cell>U</cell><cell>B</cell><cell>E</cell><cell>R</cell><cell>T</cell><cell>A</cell><cell>D</cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell>V</cell></row><row><cell></cell><cell>X</cell><cell></cell><cell>N</cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell><cell>U</cell><cell>L</cell><cell>V</cell><cell>A</cell></row><row><cell></cell><cell>U</cell><cell>R</cell><cell>E</cell><cell>T</cell><cell>R</cell><cell>A</cell><cell></cell><cell>L</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>G</cell></row><row><cell></cell><cell>A</cell><cell></cell><cell>S</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell>E</cell><cell>S</cell><cell>T</cell><cell>R</cell><cell>O</cell><cell>G</cell><cell>E</cell><cell>N</cell><cell>O</cell><cell></cell><cell></cell><cell>I</cell></row><row><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell>N</cell></row><row><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>P</cell><cell>R</cell><cell>O</cell><cell>S</cell><cell>T</cell><cell>A</cell><cell>T</cell><cell>A</cell></row><row><cell></cell><cell>F</cell><cell>E</cell><cell>C</cell><cell>U</cell><cell>N</cell><cell>D</cell><cell>A</cell><cell>C</cell><cell>I</cell><cell>O</cell><cell>N</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell></row><row><cell></cell><cell>E</cell><cell>S</cell><cell>P</cell><cell>E</cell><cell>R</cell><cell>M</cell><cell>A</cell><cell>T</cell><cell>O</cell><cell>Z</cell><cell>O</cell><cell>I</cell><cell>D</cell><cell>E</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>T</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>E</cell><cell></cell><cell>T</cell><cell>E</cell><cell>S</cell><cell>T</cell><cell>I</cell><cell>C</cell><cell>U</cell><cell>L</cell><cell>O</cell><cell>S</cell><cell></cell><cell>A</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>U</cell><cell></cell><cell>R</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>A</cell><cell></cell><cell>E</cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>G</cell><cell>E</cell><cell>N</cell><cell>I</cell><cell>T</cell><cell>A</cell><cell>L</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>S</cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>J</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell>E</cell><cell>M</cell><cell>E</cell><cell>N</cell><cell>I</cell><cell>N</cell><cell>O</cell><cell></cell></row><row><cell></cell><cell></cell><cell>O</cell><cell>V</cell><cell>U</cell><cell>L</cell><cell>A</cell><cell>C</cell><cell>I</cell><cell>O</cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>HORMONAS</word><def>Son mol&amp;#x00E9;culas producidas por el sistema endocrino que env&amp;#x00ED;an mensajes a varias partes del cuerpo</def></item><item><word>PUBERTAD</word><def>Tercera etapa de desarrollo de las personas, en todo aspecto.</def></item><item><word>VULVA</word><def>&amp;#x00BF;&amp;#x00D3;rgano externo femenino? </def></item><item><word>URETRA</word><def>&amp;#x00BF;Conducto que lleva la orina fuera del cuerpo? </def></item><item><word>ESTROGENO</word><def>&amp;#x00BF;Hormona sexual femenina principal? </def></item><item><word>PROSTATA</word><def>&amp;#x00BF;Gl&amp;#x00E1;ndula masculina que produce l&amp;#x00ED;quido seminal? </def></item><item><word>FECUNDACION</word><def>&amp;#x00BF;Uni&amp;#x00F3;n del espermatozoide y el &amp;#x00F3;vulo? </def></item><item><word>ESPERMATOZOIDE</word><def>&amp;#x00BF;C&amp;#x00E9;lula reproductora masculina? </def></item><item><word>TESTICULOS</word><def>&amp;#x00BF;Gl&amp;#x00E1;ndulas masculinas que producen espermatozoides? </def></item><item><word>GENITALES</word><def>El pene y la vajina tambi&amp;#x00E9;n se les llama</def></item><item><word>FEMENINO</word><def>El sexo de la mujer se dice...</def></item><item><word>OVULACION</word><def>&amp;#x00BF;Proceso de liberaci&amp;#x00F3;n del &amp;#x00F3;vulo del ovario? </def></item><item><word>RI&amp;#x00D1;ONES</word><def>&amp;#x00BF;&amp;#x00D3;rganos principales que filtran la sangre y producen orina? </def></item><item><word>SEXUALES</word><def>El pene, vagina, senos, vellos p&amp;#x00FA;bicos, son &amp;#x00F3;rganos ....</def></item><item><word>PENE</word><def>&amp;#x00BF;&amp;#x00D3;rgano copulador masculino? </def></item><item><word>SEXUAL</word><def>El desarrollo ..... de la mujer es primero que el hombre.</def></item><item><word>OVARIO</word><def>&amp;#x00BF;&amp;#x00D3;rgano femenino que produce &amp;#x00F3;vulos? </def></item><item><word>OVULO</word><def>&amp;#x00BF;C&amp;#x00E9;lula reproductora femenina? </def></item><item><word>VAGINA</word><def>&amp;#x00BF;Conducto que conecta el &amp;#x00FA;tero con el exterior? </def></item><item><word>UTERO</word><def>&amp;#x00BF;&amp;#x00D3;rgano donde se implanta y desarrolla el feto? </def></item><item><word>TETOSTERONA</word><def>&amp;#x00BF;Hormona sexual masculina principal? </def></item><item><word>MAMARIA</word><def>&amp;#x00BF;Gl&amp;#x00E1;ndula que producen leche en la mujer? </def></item><item><word>MENSTRUACION</word><def>Durante d&amp;#x00ED;as la mujer para por un proceso de sangrado, debido a la....</def></item><item><word>URETERES</word><def>&amp;#x00BF;Conductos que transportan la orina de los ri&amp;#x00F1;ones a la vejiga? </def></item><item><word>TROMPAS</word><def>&amp;#x00BF;Conductos que transportan el &amp;#x00F3;vulo al &amp;#x00FA;tero, es la  ..... de falopio? </def></item><item><word>VEJIGA</word><def>&amp;#x00BF;&amp;#x00D3;rgano que almacena la orina</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>CONOCIENDO EL DESARROLLO SEXUAL HUMANO</exercise-subtitle>
+<instructions>ESCRIBE UNA PALABRA SEGUN LAS PREGUNTAS</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTUACION ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#ff80ff</page-bg-color>
+<title-color>#000080</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000040</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#0080ff</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

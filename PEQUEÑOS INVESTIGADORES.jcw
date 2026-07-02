@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>El proceso de investigaci&amp;#x00F3;n en estudiantes de primaria se concibe como una exploraci&amp;#x00F3;n guiada y activa para fomentar la curiosidad y el desarrollo del pensamiento cr&amp;#x00ED;tico. Inicialmente, se motiva a los ni&amp;#x00F1;os a identificar preguntas o temas de su inter&amp;#x00E9;s, transformando su asombro natural en un punto de partida para la indagaci&amp;#x00F3;n. La siguiente etapa implica la b&amp;#x00FA;squeda de informaci&amp;#x00F3;n en diversas fuentes accesibles, como libros ilustrados, enciclopedias sencillas, recursos digitales supervisados y entrevistas cortas con personas conocedoras del tema.Una vez recopilada la informaci&amp;#x00F3;n, los estudiantes aprenden a organizarla de manera sencilla, identificando ideas principales y registrando sus hallazgos a trav&amp;#x00E9;s de dibujos, esquemas o frases cortas. Finalmente, comparten sus descubrimientos con sus compa&amp;#x00F1;eros y el docente, desarrollando habilidades de comunicaci&amp;#x00F3;n y consolidando su aprendizaje.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>El proceso de investigaci&amp;#x00F3;n en estudiantes de primaria se concibe como una exploraci&amp;#x00F3;n guiada y activa para fomentar la curiosidad y el desarrollo del pensamiento cr&amp;#x00ED;tico. Inicialmente, se motiva a los ni&amp;#x00F1;os a identificar preguntas o temas de su inter&amp;#x00E9;s, transformando su asombro natural en un punto de partida para la indagaci&amp;#x00F3;n. La siguiente etapa implica la b&amp;#x00FA;squeda de informaci&amp;#x00F3;n en diversas fuentes accesibles, como libros ilustrados, enciclopedias sencillas, recursos digitales supervisados y entrevistas cortas con personas conocedoras del tema.Una vez recopilada la informaci&amp;#x00F3;n, los estudiantes aprenden a organizarla de manera sencilla, identificando ideas principales y registrando sus hallazgos a trav&amp;#x00E9;s de dibujos, esquemas o frases cortas. Finalmente, comparten sus descubrimientos con sus compa&amp;#x00F1;eros y el docente, desarrollando habilidades de comunicaci&amp;#x00F3;n y consolidando su aprendizaje.                                                         </title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell>T</cell><cell></cell><cell>D</cell><cell></cell><cell></cell></row><row><cell></cell><cell>F</cell><cell>O</cell><cell>R</cell><cell>M</cell><cell>U</cell><cell>L</cell><cell>A</cell><cell>R</cell><cell></cell><cell>R</cell><cell>E</cell><cell>L</cell><cell>E</cell><cell>E</cell><cell>R</cell><cell></cell><cell>A</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>A</cell><cell></cell><cell>T</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>C</cell><cell>U</cell><cell>R</cell><cell>I</cell><cell>O</cell><cell>S</cell><cell>I</cell><cell>D</cell><cell>A</cell><cell>D</cell><cell></cell><cell>R</cell><cell></cell><cell>B</cell><cell></cell><cell>O</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>C</cell><cell>A</cell><cell>U</cell><cell>S</cell><cell>A</cell><cell>S</cell></row><row><cell></cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>J</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>I</cell><cell></cell><cell>C</cell><cell>O</cell><cell>N</cell><cell>O</cell><cell>C</cell><cell>I</cell><cell>M</cell><cell>I</cell><cell>E</cell><cell>N</cell><cell>T</cell><cell>O</cell><cell></cell><cell>A</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>R</cell></row><row><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>L</cell><cell>U</cell><cell>P</cell><cell>A</cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>E</cell></row><row><cell></cell><cell></cell><cell>V</cell><cell>E</cell><cell>R</cell><cell>A</cell><cell>C</cell><cell>I</cell><cell>D</cell><cell>A</cell><cell>D</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell>N</cell><cell>O</cell><cell>T</cell><cell>A</cell><cell>S</cell></row><row><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell>U</cell></row><row><cell></cell><cell>E</cell><cell>X</cell><cell>P</cell><cell>L</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell>R</cell><cell></cell><cell>G</cell><cell>R</cell><cell>A</cell><cell>F</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell>R</cell><cell></cell><cell>M</cell></row><row><cell>L</cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>E</cell></row><row><cell>I</cell><cell>N</cell><cell>T</cell><cell>E</cell><cell>R</cell><cell>N</cell><cell>E</cell><cell>T</cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell>N</cell></row><row><cell>B</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Q</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>R</cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell>A</cell><cell>C</cell><cell>L</cell><cell>A</cell><cell>R</cell><cell>A</cell><cell>R</cell><cell></cell></row><row><cell>O</cell><cell></cell><cell></cell><cell>A</cell><cell>P</cell><cell>R</cell><cell>E</cell><cell>N</cell><cell>D</cell><cell>E</cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell>E</cell><cell>G</cell><cell>L</cell><cell>A</cell><cell></cell><cell>I</cell><cell>N</cell><cell>T</cell><cell>E</cell><cell>R</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>FORMULAR</word><def>Usamos para hacer preguntas claras, se debe f......</def></item><item><word>RELEER</word><def>Si o no entendemos algo del proyecto hay que r........ la teoria. </def></item><item><word>CURIOSIDAD</word><def>Si desarrollamos al buscar respuestas, debemos considerar como una c..... </def></item><item><word>CAUSAS</word><def>Buscamos si algo es diferente, como efectos y c........</def></item><item><word>CONOCIMIENTO</word><def>Siempre aprendemos al investigar un c.........</def></item><item><word>LUPA</word><def>Es una herramienta para observar cosas muy peque&amp;#x00F1;as, es la l.....</def></item><item><word>VERACIDAD</word><def>Siempre buscamos que la informaci&amp;#x00F3;n o investigaci&amp;#x00F3;n sea v........</def></item><item><word>NOTAS</word><def>Cuando organizamos con nuestras ideas, debe haber indicios mediante las n......</def></item><item><word>EXPLICAR</word><def>Cuando compartimos lo que aprendimos, se debe e......</def></item><item><word>GRAFICAR</word><def>Presentamos y mostramos con im&amp;#x00E1;genes en un trabajo. eso significa que se puede g.....</def></item><item><word>INTERNET</word><def>Dependeremos de fuentes de informaci&amp;#x00F3;n, vamos al i..... </def></item><item><word>ACLARAR</word><def>Se tiene que a....... si la informaci&amp;#x00F3;n es confusa</def></item><item><word>APRENDER</word><def>Si encontramos algo nuevo, significa que vamos a a........ del proyecto.</def></item><item><word>REGLA</word><def>Objetos para medir es la r......</def></item><item><word>INTERES</word><def>Cuando explicamos a otros del proyecto, se tiene que presentar i....... </def></item><item><word>CONCLUIR</word><def>Al final de la investigaci&amp;#x00F3;n, que sucede con el proyecto se debe c.....</def></item><item><word>LEER</word><def>La informaci&amp;#x00F3;n encontrada se tiene que l....   para iniciar el rpoyecto.</def></item><item><word>TRABAJO</word><def>Al momento que presentamos sobre lo investigado, se llama el .......</def></item><item><word>DATOS</word><def>Comparamos para encontrar similitudes, entre los d....</def></item><item><word>INFORMACION</word><def>Buscamos para responder nuestra pregunta, es la  i.........</def></item><item><word>PREGUNTAR</word><def>Lo primero al investigar algo, se tiene que .........</def></item><item><word>IDEAS</word><def>Qu&amp;#x00E9; obtenemos de las informaciones recogidas, se tiene las i......</def></item><item><word>ANOTAR</word><def>Hacemos con los resultados de un experimento, es a.......</def></item><item><word>RESUMEN</word><def>Qu&amp;#x00E9; decimos con nuestras propias palabras sobre el proyecto, un r........</def></item><item><word>RESPUESTA</word><def>Qu&amp;#x00E9; obtenemos al final de investigar, la r..........</def></item><item><word>COMPARAR</word><def>Qu&amp;#x00E9; hacemos con diferentes fuentes y nuestro proyecto es c........</def></item><item><word>LIBROS</word><def>Tambi&amp;#x00E9;n podemos buscar informaci&amp;#x00F3;n en los   l..........</def></item><item><word>ESQUEMA</word><def>Se debe dibujar de lo que observamos mediante un ........</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>PEQUE&amp;#x00D1;OS INVESTIGADORES</exercise-subtitle>
+<instructions>LEE LOS ENUNCIADOS Y COMPLETA PALABRAS SOBRE UNA MINI INVESTIGACION</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA.</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>TU PUNTAJE ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#ffff80</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#80ffff</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#c0c0c0</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

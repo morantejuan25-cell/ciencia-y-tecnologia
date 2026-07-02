@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>La Tierra, nuestro hogar, clama por auxilio ante la creciente amenaza de la contaminaci&amp;#x00F3;n ambiental. Desde la atm&amp;#x00F3;sfera cargada de gases t&amp;#x00F3;xicos hasta los oc&amp;#x00E9;anos repletos de pl&amp;#x00E1;sticos, pasando por la devastaci&amp;#x00F3;n de nuestros bosques y la erosi&amp;#x00F3;n de nuestros suelos, las consecuencias de nuestras acciones irresponsables son cada vez m&amp;#x00E1;s evidentes. La p&amp;#x00E9;rdida de biodiversidad, el aumento de enfermedades respiratorias, la alteraci&amp;#x00F3;n de los patrones clim&amp;#x00E1;ticos y la escasez de recursos naturales son solo algunos de los s&amp;#x00ED;ntomas de un planeta enfermo. Ignorar esta realidad es hipotecar el futuro de las pr&amp;#x00F3;ximas generaciones y poner en riesgo la propia existencia de la vida tal como la conocemos.Es imperativo despertar una conciencia colectiva y tomar medidas urgentes y decididas. La transici&amp;#x00F3;n hacia energ&amp;#x00ED;as limpias, la adopci&amp;#x00F3;n de pr&amp;#x00E1;cticas agr&amp;#x00ED;colas sostenibles, la promoci&amp;#x00F3;n de la econom&amp;#x00ED;a circular, la protecci&amp;#x00F3;n de nuestros ecosistemas y la reducci&amp;#x00F3;n</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>La Tierra, nuestro hogar, clama por auxilio ante la creciente amenaza de la contaminaci&amp;#x00F3;n ambiental. Desde la atm&amp;#x00F3;sfera cargada de gases t&amp;#x00F3;xicos hasta los oc&amp;#x00E9;anos repletos de pl&amp;#x00E1;sticos, pasando por la devastaci&amp;#x00F3;n de nuestros bosques y la erosi&amp;#x00F3;n de nuestros suelos, las consecuencias de nuestras acciones irresponsables son cada vez m&amp;#x00E1;s evidentes. La p&amp;#x00E9;rdida de biodiversidad, el aumento de enfermedades respiratorias, la alteraci&amp;#x00F3;n de los patrones clim&amp;#x00E1;ticos y la escasez de recursos naturales son solo algunos de los s&amp;#x00ED;ntomas de un planeta enfermo. Ignorar esta realidad es hipotecar el futuro de las pr&amp;#x00F3;ximas generaciones y poner en riesgo la propia existencia de la vida tal como la conocemos.Es imperativo despertar una conciencia colectiva y tomar medidas urgentes y decididas. La transici&amp;#x00F3;n hacia energ&amp;#x00ED;as limpias, la adopci&amp;#x00F3;n de pr&amp;#x00E1;cticas agr&amp;#x00ED;colas sostenibles, la promoci&amp;#x00F3;n de la econom&amp;#x00ED;a circular, la protecci&amp;#x00F3;n de nuestros ecosistemas y la reducci&amp;#x00F3;n</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell>T</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>O</cell><cell>E</cell><cell>R</cell><cell>O</cell><cell>S</cell><cell>O</cell><cell>L</cell><cell>E</cell><cell>S</cell><cell></cell><cell>H</cell><cell>I</cell><cell>G</cell><cell>I</cell><cell>E</cell><cell>N</cell><cell>E</cell><cell></cell><cell></cell><cell></cell></row><row><cell>X</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>H</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell>I</cell><cell>N</cell><cell>V</cell><cell>A</cell><cell>S</cell><cell>O</cell><cell>R</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>C</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>O</cell><cell></cell><cell>A</cell><cell>G</cell><cell>R</cell><cell>I</cell><cell>C</cell><cell>U</cell><cell>L</cell><cell>T</cell><cell>U</cell><cell>R</cell><cell>A</cell><cell></cell><cell>H</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>M</cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>B</cell></row><row><cell>G</cell><cell>A</cell><cell>S</cell><cell>E</cell><cell>S</cell><cell></cell><cell>N</cell><cell>O</cell><cell>C</cell><cell>T</cell><cell>U</cell><cell>R</cell><cell>N</cell><cell>O</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell></row><row><cell></cell><cell>R</cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell>S</cell></row><row><cell></cell><cell>I</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell>E</cell><cell>T</cell><cell>A</cell><cell>N</cell><cell>O</cell><cell></cell><cell>U</cell></row><row><cell></cell><cell>N</cell><cell>U</cell><cell>C</cell><cell>L</cell><cell>E</cell><cell>A</cell><cell>R</cell><cell>E</cell><cell>S</cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>R</cell></row><row><cell></cell><cell>O</cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell>T</cell><cell>E</cell><cell>R</cell><cell>M</cell><cell>I</cell><cell>C</cell><cell>A</cell></row><row><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>B</cell><cell>O</cell><cell>S</cell><cell>Q</cell><cell>U</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell>E</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>A</cell><cell>D</cell><cell>E</cell><cell>C</cell><cell>U</cell><cell>A</cell><cell>D</cell><cell>O</cell><cell></cell><cell>A</cell><cell>G</cell><cell>U</cell><cell>A</cell><cell>S</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>G</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>N</cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>A</cell><cell>C</cell><cell>U</cell><cell>S</cell><cell>T</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell>A</cell><cell>C</cell><cell>I</cell><cell>D</cell><cell>A</cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell>I</cell><cell>M</cell><cell>P</cell><cell>I</cell><cell>E</cell><cell>Z</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>M</cell><cell>A</cell><cell>S</cell><cell>I</cell><cell>V</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>OEROSOLES</word><def>Uso de a............ con clorofluorocarbonos (CFCs).</def></item><item><word>HIGIENE</word><def>Uso de micropl&amp;#x00E1;sticos en productos de h........... y cosm&amp;#x00E9;ticos</def></item><item><word>INVASORES</word><def>Introducci&amp;#x00F3;n de especies i.............. en ecosistemas</def></item><item><word>AGRICULTURA</word><def>Uso excesivo de fertilizantes y pesticidas en la a...............</def></item><item><word>GASES</word><def>Emisiones de g.......... de efecto invernadero de industrias.</def></item><item><word>NOCTURNOS</word><def>Contaminaci&amp;#x00F3;n lum&amp;#x00ED;nica que afecta ecosistemas n............</def></item><item><word>METANO</word><def>Liberaci&amp;#x00F3;n de m............ por la ganader&amp;#x00ED;a intensiva.</def></item><item><word>NUCLEARES</word><def>Pruebas n............ y accidentes radiactivos.</def></item><item><word>TERMICA</word><def>Contaminaci&amp;#x00F3;n t...........de cuerpos de agua por industrias.</def></item><item><word>BOSQUES</word><def>Deforestaci&amp;#x00F3;n masiva de b...........</def></item><item><word>ADECUADO</word><def>Desechos electr&amp;#x00F3;nicos sin reciclaje a...............</def></item><item><word>AGUAS</word><def>Vertido de a......... residuales sin tratamiento.</def></item><item><word>ACUSTICA</word><def>Contaminaci&amp;#x00F3;n a........... de ciudades y actividades industriales.</def></item><item><word>ACIDA</word><def>Lluvia &amp;#x00E1;....... causada por emisiones industriales.</def></item><item><word>LIMPIEZA</word><def>Uso de solventes y productos de l........... t&amp;#x00F3;xicos</def></item><item><word>MASIVA</word><def>Producci&amp;#x00F3;n m.......... de productos desechables.</def></item><item><word>TOXICO</word><def>Liberaci&amp;#x00F3;n de qu&amp;#x00ED;micos t......... por industrias.</def></item><item><word>VEHICULOS</word><def>Transporte basado en v............... de combusti&amp;#x00F3;n interna.</def></item><item><word>DESECHOS</word><def>Miner&amp;#x00ED;a a cielo abierto y sus d..............</def></item><item><word>FORESTALES</word><def>Incendios f............ provocados</def></item><item><word>MARINOS</word><def>Sobrepesca y destrucci&amp;#x00F3;n de h&amp;#x00E1;bitats m..........</def></item><item><word>BASURA</word><def>Disposici&amp;#x00F3;n inadecuada de b............ en vertederos.</def></item><item><word>FOSILES</word><def>Quemar combustibles f........... (carb&amp;#x00F3;n, petr&amp;#x00F3;leo, gas).</def></item><item><word>AMBIENTAL</word><def>Falta de conciencia y educaci&amp;#x00F3;n a..............</def></item><item><word>SUELOS</word><def>Construcci&amp;#x00F3;n y urbanizaci&amp;#x00F3;n descontrolada de s........</def></item><item><word>OCEANOS</word><def>Acumulaci&amp;#x00F3;n de residuos pl&amp;#x00E1;sticos en o........... y tierra.</def></item><item><word>FUGAS</word><def>F......... de petr&amp;#x00F3;leo y sus derivados.</def></item><item><word>AGUA</word><def>Consumo excesivo de a........ y su contaminaci&amp;#x00F3;n.</def></item><item><word>ANIMAL</word><def>Experimentaci&amp;#x00F3;n a......... con liberaci&amp;#x00F3;n de residuos peligrosos.</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>LAS FORMAS DE CONTAMINAR AL PLANETA TIERRA</exercise-subtitle>
+<instructions>LEE LOS ENUNCIADOS Y COMPLETA LA PALABRA SOBRE LA CONTAMINACI&amp;#x00D3;N AMBIENTAL</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTUACI&amp;#x00D3;N ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#c0c0c0</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#004080</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

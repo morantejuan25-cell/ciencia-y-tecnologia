@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>Los ecosistemas son la base de la vida para todos los animales. Proporcionan los recursos esenciales que necesitan para sobrevivir, como alimento, agua, refugio y oportunidades de reproducci&amp;#x00F3;n. La intrincada red de interacciones entre las diferentes especies dentro de un ecosistema asegura un equilibrio que sustenta la biodiversidad. Cuando los ecosistemas son saludables y diversos, pueden resistir mejor las perturbaciones y continuar brindando estos servicios vitales a las poblaciones animales. La p&amp;#x00E9;rdida o degradaci&amp;#x00F3;n de los ecosistemas, ya sea por la destrucci&amp;#x00F3;n del h&amp;#x00E1;bitat, la contaminaci&amp;#x00F3;n o el cambio clim&amp;#x00E1;tico, tiene consecuencias directas y devastadoras para la fauna, lo que a menudo conduce a la disminuci&amp;#x00F3;n de las poblaciones e incluso a la extinci&amp;#x00F3;n. Por lo tanto, la conservaci&amp;#x00F3;n de los ecosistemas es fundamental para la supervivencia y el bienestar de todo el reino animal.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>Los ecosistemas son la base de la vida para todos los animales. Proporcionan los recursos esenciales que necesitan para sobrevivir, como alimento, agua, refugio y oportunidades de reproducci&amp;#x00F3;n. La intrincada red de interacciones entre las diferentes especies dentro de un ecosistema asegura un equilibrio que sustenta la biodiversidad. Cuando los ecosistemas son saludables y diversos, pueden resistir mejor las perturbaciones y continuar brindando estos servicios vitales a las poblaciones animales. La p&amp;#x00E9;rdida o degradaci&amp;#x00F3;n de los ecosistemas, ya sea por la destrucci&amp;#x00F3;n del h&amp;#x00E1;bitat, la contaminaci&amp;#x00F3;n o el cambio clim&amp;#x00E1;tico, tiene consecuencias directas y devastadoras para la fauna, lo que a menudo conduce a la disminuci&amp;#x00F3;n de las poblaciones e incluso a la extinci&amp;#x00F3;n. Por lo tanto, la conservaci&amp;#x00F3;n de los ecosistemas es fundamental para la supervivencia y el bienestar de todo el reino animal.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell>I</cell><cell>C</cell><cell>H</cell><cell>O</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell></row><row><cell></cell><cell>H</cell><cell>U</cell><cell>M</cell><cell>A</cell><cell>N</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell></row><row><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell>R</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell></row><row><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell>H</cell><cell>O</cell><cell>G</cell><cell>A</cell><cell>R</cell><cell></cell><cell></cell><cell>S</cell></row><row><cell></cell><cell></cell><cell>I</cell><cell></cell><cell>C</cell><cell>O</cell><cell>S</cell><cell>T</cell><cell>E</cell><cell>R</cell><cell>O</cell><cell>S</cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>I</cell></row><row><cell>P</cell><cell></cell><cell>O</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell></row><row><cell>A</cell><cell></cell><cell>N</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>H</cell><cell>A</cell><cell>B</cell><cell>I</cell><cell>T</cell><cell>A</cell><cell>T</cell></row><row><cell>I</cell><cell></cell><cell></cell><cell>P</cell><cell>A</cell><cell>S</cell><cell>T</cell><cell>I</cell><cell>Z</cell><cell>A</cell><cell>L</cell><cell>E</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell></row><row><cell>S</cell><cell></cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>M</cell></row><row><cell>A</cell><cell>M</cell><cell>B</cell><cell>I</cell><cell>E</cell><cell>N</cell><cell>T</cell><cell>A</cell><cell>L</cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell>E</cell><cell>L</cell><cell>V</cell><cell>A</cell></row><row><cell>J</cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell></row><row><cell>E</cell><cell></cell><cell>P</cell><cell>R</cell><cell>O</cell><cell>T</cell><cell>E</cell><cell>G</cell><cell>E</cell><cell>R</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>V</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell>C</cell><cell>E</cell><cell>A</cell><cell>N</cell><cell>I</cell><cell>C</cell><cell>O</cell><cell>S</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>A</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell>U</cell></row><row><cell></cell><cell>A</cell><cell>N</cell><cell>I</cell><cell>M</cell><cell>A</cell><cell>L</cell><cell></cell><cell>R</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>S</cell></row><row><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>U</cell><cell></cell><cell>M</cell><cell>O</cell><cell>D</cell><cell>E</cell><cell>L</cell><cell>A</cell><cell>N</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>T</cell></row><row><cell>L</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>O</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>E</cell></row><row><cell>I</cell><cell></cell><cell>G</cell><cell>E</cell><cell>S</cell><cell>T</cell><cell>I</cell><cell>O</cell><cell>N</cell><cell></cell><cell>S</cell><cell>A</cell><cell>L</cell><cell>U</cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell></row><row><cell>M</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>T</cell></row><row><cell>A</cell><cell>D</cell><cell>A</cell><cell>P</cell><cell>T</cell><cell>A</cell><cell>N</cell><cell></cell><cell>A</cell><cell></cell><cell>E</cell><cell>Q</cell><cell>U</cell><cell>I</cell><cell>L</cell><cell>I</cell><cell>B</cell><cell>R</cell><cell>I</cell><cell>O</cell></row></grid>
+
+<clues><item><word>NICHOS</word><def>Los reptiles se han adaptado a una amplia gama de ............. ecol&amp;#x00F3;gicos</def></item><item><word>HUMANA</word><def>La actividad ............... a menudo representa una amenaza significativa para los ecosistemas animales. </def></item><item><word>RICA</word><def>Los ecosistemas pr&amp;#x00F3;speros rebosan de una r........... diversidad animal</def></item><item><word>HOGAR</word><def>Los ecosistemas forestales son h........ de una gran variedad de animales. </def></item><item><word>COSTEROS</word><def>Los ecosistemas c.............. son zonas de transici&amp;#x00F3;n din&amp;#x00E1;micas con diversa vida animal. </def></item><item><word>HABITAT</word><def>La fragmentaci&amp;#x00F3;n del h............ amenaza la conectividad de los ecosistemas animales. </def></item><item><word>PASTIZALES</word><def>Los ecosistemas de p............ sustentan grandes herb&amp;#x00ED;voros y sus depredadores. </def></item><item><word>AMBIENTAL</word><def>Apreciar los ecosistemas animales fomenta un sentido de responsabilidad a..............</def></item><item><word>SELVA</word><def>Los ecosistemas terrestres var&amp;#x00ED;an enormemente, desde selvas tropicales hasta desiertos. </def></item><item><word>PROTEGER</word><def>P................ los ecosistemas es invertir en el futuro de la vida animal. </def></item><item><word>OCEANICOS</word><def>Los mam&amp;#x00ED;feros marinos son componentes clave de los ecosistemas o...................... </def></item><item><word>ANIMAL</word><def>Cada a........ tiene su papel en el tapiz de su ecosistema. </def></item><item><word>MODELAN</word><def>Los animales m................ activamente sus ecosistemas a trav&amp;#x00E9;s de sus comportamientos</def></item><item><word>GESTION</word><def>La comprensi&amp;#x00F3;n de las interacciones animales es clave para la g........... de los ecosistemas. </def></item><item><word>SALUD</word><def>La s............ humana est&amp;#x00E1; intr&amp;#x00ED;nsecamente ligada a la salud de los ecosistemas animales. </def></item><item><word>ADAPTAN</word><def>Los animales se a.......... continuamente a sus ecosistemas cambiantes.</def></item><item><word>EQUILIBRIO</word><def>Los depredadores mantienen el e............... de las poblaciones de presas en los ecosistemas. </def></item><item><word>FUNCION</word><def>La interacci&amp;#x00F3;n entre animales y plantas es fundamental para la f.......... del ecosistema. </def></item><item><word>CICLO</word><def>Los insectos desempe&amp;#x00F1;an funciones cruciales en la polinizaci&amp;#x00F3;n y el c....... de nutrientes de los ecosistemas. </def></item><item><word>SANOS</word><def>Los ecosistemas s.......... apoyan poblaciones animales robustas. </def></item><item><word>ECOSISTEMA</word><def>Cada animal contribuye a la singularidad de su e..............</def></item><item><word>AVES</word><def>Las a.......... migratorias conectan diferentes ecosistemas a lo largo de sus rutas. </def></item><item><word>CRIADEROS</word><def>Los ecosistemas de humedales son importantes c............. para muchas especies animales. </def></item><item><word>PAISAJE</word><def>Los herb&amp;#x00ED;voros dan forma a los p.............. vegetales de sus ecosistemas. </def></item><item><word>VIDA</word><def>Los ecosistemas acu&amp;#x00E1;ticos albergan una incre&amp;#x00ED;ble variedad de v......... animal. </def></item><item><word>REFUGIO</word><def>Los ecosistemas proporcionan r............. y lugares de reproducci&amp;#x00F3;n para los animales. </def></item><item><word>SENSIBLES</word><def>Los anfibios son indicadores s............. de la salud de los ecosistemas</def></item><item><word>EVOLUCION</word><def>Los ecosistemas son sistemas din&amp;#x00E1;micos en constante e................. </def></item><item><word>SUSTENTO</word><def>Los ecosistemas proporcionan servicios esenciales m&amp;#x00E1;s all&amp;#x00E1; del s................. animal. </def></item><item><word>ARMONIA</word><def>La belleza de la naturaleza se refleja en la a............... de los ecosistemas animales</def></item><item><word>REDES</word><def>Las complejas r......... alimentarias conectan a todos los animales dentro de un ecosistema. </def></item><item><word>CLIMA</word><def>Los cambios en el c......... pueden alterar dr&amp;#x00E1;sticamente los ecosistemas animales</def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>FUNCIONALIDAD Y EQUILIBRIO DE LOS ECOSISTEMAS </exercise-subtitle>
+<instructions>LEE LOS ENUNCIADOS Y COMPLETA LA  PALABRA SOBRE ECOSISTEMAS FUNCIONALES</instructions>
+<guess-correct>CORRETO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>SU PUNTUACION ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#80ff80</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#8080c0</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>

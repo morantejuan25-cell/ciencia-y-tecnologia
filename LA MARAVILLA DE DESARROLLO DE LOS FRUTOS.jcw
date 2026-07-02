@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jcross-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>WALTHER</dc:creator>
+    <dc:title>Comer frutas es mucho m&amp;#x00E1;s que un simple acto de nutrici&amp;#x00F3;n; es una inversi&amp;#x00F3;n en nuestra salud y bienestar integral. Cada bocado nos conecta directamente con la generosidad de la naturaleza, ofreci&amp;#x00E9;ndonos un abanico de sabores vibrantes, texturas refrescantes y un c&amp;#x00F3;ctel natural de vitaminas, minerales y antioxidantes. Integrar frutas en nuestra dieta diaria no solo fortalece nuestro sistema inmunol&amp;#x00F3;gico y previene enfermedades, sino que tambi&amp;#x00E9;n nos aporta energ&amp;#x00ED;a natural y vitalidad. Es un recordatorio constante de que los alimentos m&amp;#x00E1;s beneficiosos y deliciosos a menudo provienen directamente de la tierra, invit&amp;#x00E1;ndonos a apreciar la simplicidad y la abundancia que nos rodea. Al elegir frutas, estamos optando por un camino de salud consciente y un respeto profundo por el ciclo natural de la vida.</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>Comer frutas es mucho m&amp;#x00E1;s que un simple acto de nutrici&amp;#x00F3;n; es una inversi&amp;#x00F3;n en nuestra salud y bienestar integral. Cada bocado nos conecta directamente con la generosidad de la naturaleza, ofreci&amp;#x00E9;ndonos un abanico de sabores vibrantes, texturas refrescantes y un c&amp;#x00F3;ctel natural de vitaminas, minerales y antioxidantes. Integrar frutas en nuestra dieta diaria no solo fortalece nuestro sistema inmunol&amp;#x00F3;gico y previene enfermedades, sino que tambi&amp;#x00E9;n nos aporta energ&amp;#x00ED;a natural y vitalidad. Es un recordatorio constante de que los alimentos m&amp;#x00E1;s beneficiosos y deliciosos a menudo provienen directamente de la tierra, invit&amp;#x00E1;ndonos a apreciar la simplicidad y la abundancia que nos rodea. Al elegir frutas, estamos optando por un camino de salud consciente y un respeto profundo por el ciclo natural de la vida.</title>
+
+
+
+<timer><seconds>2700</seconds><include-timer>1</include-timer></timer><reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<crossword>
+<grid><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>P</cell><cell>L</cell><cell>A</cell><cell>T</cell><cell>A</cell><cell>N</cell><cell>O</cell><cell></cell><cell>C</cell><cell>A</cell><cell>L</cell><cell>C</cell><cell>I</cell><cell>O</cell></row><row><cell>E</cell><cell>T</cell><cell>I</cell><cell>L</cell><cell>E</cell><cell>N</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell>E</cell><cell>N</cell><cell>D</cell><cell>O</cell><cell>C</cell><cell>A</cell><cell>R</cell><cell>P</cell><cell>I</cell><cell>O</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell>M</cell><cell></cell><cell></cell></row><row><cell>I</cell><cell>N</cell><cell>D</cell><cell>E</cell><cell>H</cell><cell>I</cell><cell>S</cell><cell>C</cell><cell>E</cell><cell>N</cell><cell>T</cell><cell>E</cell><cell></cell><cell>D</cell><cell>R</cell><cell>U</cell><cell>P</cell><cell>A</cell><cell></cell><cell>A</cell></row><row><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>E</cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell>N</cell></row><row><cell>L</cell><cell>I</cell><cell>M</cell><cell>O</cell><cell>N</cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>V</cell><cell></cell><cell>G</cell><cell></cell><cell></cell><cell>E</cell><cell></cell><cell>I</cell></row><row><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell>A</cell><cell>N</cell><cell>Z</cell><cell>A</cell><cell>N</cell><cell>A</cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>M</cell></row><row><cell>N</cell><cell>A</cell><cell>R</cell><cell>A</cell><cell>N</cell><cell>J</cell><cell>A</cell><cell></cell><cell>U</cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>D</cell><cell></cell><cell>P</cell><cell>I</cell><cell>&amp;#x00D1;</cell><cell>A</cell></row><row><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>H</cell><cell>I</cell><cell>G</cell><cell>O</cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>L</cell></row><row><cell></cell><cell>S</cell><cell></cell><cell>P</cell><cell></cell><cell>B</cell><cell></cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>E</cell></row><row><cell></cell><cell>E</cell><cell>P</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell>R</cell><cell>P</cell><cell>I</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell></row><row><cell></cell><cell>M</cell><cell></cell><cell>O</cell><cell></cell><cell>Y</cell><cell></cell><cell></cell><cell>P</cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>F</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>I</cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell>L</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell><cell>C</cell><cell></cell><cell>R</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>D</cell><cell>I</cell><cell>E</cell><cell>T</cell><cell>E</cell><cell>T</cell><cell>I</cell><cell>C</cell><cell>A</cell><cell></cell><cell>U</cell><cell>V</cell><cell>A</cell><cell></cell></row><row><cell></cell><cell>L</cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell>R</cell><cell></cell><cell>C</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>A</cell><cell>R</cell><cell>A</cell><cell>N</cell><cell>D</cell><cell>A</cell><cell>L</cell><cell>O</cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell>T</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>S</cell><cell></cell><cell></cell><cell>D</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>M</cell><cell>E</cell><cell>L</cell><cell>O</cell><cell>C</cell><cell>O</cell><cell>T</cell><cell>O</cell><cell>N</cell></row><row><cell></cell><cell></cell><cell></cell><cell>C</cell><cell>I</cell><cell>T</cell><cell>R</cell><cell>I</cell><cell>C</cell><cell>O</cell><cell>S</cell><cell></cell><cell></cell><cell></cell><cell>S</cell><cell></cell><cell>S</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell></cell><cell>A</cell><cell></cell><cell></cell><cell></cell></row></grid>
+
+<clues><item><word>PLATANO</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruto variado de amarillo generalmente alargado es una buena fuente de potasio? </def></item><item><word>CALCIO</word><def>&amp;#x00BF;Qu&amp;#x00E9; vitamina concentrada es conocida por su presencia en las frutas c&amp;#x00ED;tricos? </def></item><item><word>ETILENO</word><def>&amp;#x00BF;Qu&amp;#x00E9; gas liberan casi todas las frutas durante la maduraci&amp;#x00F3;n? </def></item><item><word>ENDOCARPIO</word><def>&amp;#x00BF;C&amp;#x00F3;mo se llama la capa interior que rodea las semillas? </def></item><item><word>INDEHISCENTE</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruto seco no se abre para liberar sus semillas?</def></item><item><word>DRUPA</word><def>&amp;#x00BF;Qu&amp;#x00E9; tipo de fruta tiene un hueso duro en su interior? </def></item><item><word>LIMON</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruta es un ejemplo consumir y nunca falta en los hogares, y es c&amp;#x00ED;trica</def></item><item><word>MANZANA</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruta es llamada prohibida? </def></item><item><word>NARANJA</word><def> &amp;#x00BF;Qu&amp;#x00E9; fruto es la combinaci&amp;#x00F3;n de - rojo + amarillo? </def></item><item><word>PI&amp;#x00D1;A</word><def>Es una fruta proveniente de nuestra selva y delicioso su estracto en jugos</def></item><item><word>HIGO</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruto de capa verde, negro y/o rosado  tiene una pulpa dulce con muchas semillas? </def></item><item><word>EPICARPIO</word><def>&amp;#x00BF;C&amp;#x00F3;mo se llama la capa exterior protectora de una fruta</def></item><item><word>DIETETICA</word><def>&amp;#x00BF;Qu&amp;#x00E9; tipo de fibra se encuentra en las frutas? </def></item><item><word>UVA</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruto morado, verde, azul oscuro crece en racimos? </def></item><item><word>ARANDALO</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruto peque&amp;#x00F1;o, azul y novedoso en estos tiempo es rico en antioxidantes? </def></item><item><word>MELOCOTON</word><def>&amp;#x00BF;Qu&amp;#x00E9; fruta es un ejemplo por su varidad e industrial familia del durazno? </def></item><item><word>CITRICOS</word><def>Las frutas de sabor agrio est&amp;#x00E1;n en el grupo de los .... </def></item><item><word>POTASIO</word><def>La varidad de pl&amp;#x00E1;tanos son &amp;#x00FA;nicos porque contienen mucho ..... </def></item><item><word>CLIMATERIO</word><def>&amp;#x00BF;C&amp;#x00F3;mo se llama el proceso de maduraci&amp;#x00F3;n de una fruta? </def></item><item><word>AGREGADO</word><def> &amp;#x00BF;Qu&amp;#x00E9; fruto se desarrolla de una sola flor con m&amp;#x00FA;ltiples ovarios? </def></item><item><word>MESOCARPIO</word><def>&amp;#x00BF;C&amp;#x00F3;mo se llama la parte comestible carnosa de una fruta? </def></item><item><word>ANIMALES</word><def> &amp;#x00BF;Qu&amp;#x00E9; proceso permite la dispersi&amp;#x00F3;n de las semillas en la naturaleza? </def></item><item><word>OVARIO</word><def>&amp;#x00BF;Qu&amp;#x00E9; parte de la flor se desarrolla en una fruta? </def></item><item><word>MULTIPLE</word><def>&amp;#x00BF;C&amp;#x00F3;mo se llama el fruto que se desarrolla de varias flores juntas? </def></item><item><word>SEMILLAS</word><def>&amp;#x00BF;Cu&amp;#x00E1;l es la funci&amp;#x00F3;n principal de una fruta es en formarse en ...? </def></item><item><word>BAYA</word><def>&amp;#x00BF;Es un fruto raro cambiando las consonates por el sonido parecido de la palabra valla? </def></item><item><word>FRESA</word><def>Es un fruto peque&amp;#x00F1;o, carnoso, rojizo, de muchas pepitas y se pueden hacer yogurt, es la ....</def></item><item><word>FRUCTOSA</word><def>&amp;#x00BF;Qu&amp;#x00E9; tipo de az&amp;#x00FA;car es abundante en las frutas maduras? </def></item><item><word>CARNOSO</word><def>La fruta de mel&amp;#x00F3;n se caracteriza por ser jugoso, dulce y .....</def></item><item><word>SANDIA</word><def>El zapallo es un fruto de los cucurbit&amp;#x00E1;ceas, su pariente es la ..... </def></item></clues>
+</crossword>
+</data>
+
+<hotpot-config-file>
+<jcross>
+<exercise-subtitle>LAS BONDADES E IMPRESIONANTES FRUTOS</exercise-subtitle>
+<instructions>DIGITA LA PALABRA QUE RESPONDA A LOS ENUNCIADOS</instructions>
+<guess-correct>CORRECTO</guess-correct>
+<guess-incorrect>ALGUNAS DE LAS RESPUESTAS NO SON CORRECTAS</guess-incorrect>
+<clues-across>PISTAS HORIZONTALES</clues-across>
+<clues-down>PISTAS VERTICALES</clues-down>
+<next-correct-letter>SE HA A&amp;#x00D1;ADIDO UNA LETRA CORRECTA</next-correct-letter>
+<include-keypad>0</include-keypad>
+<include-clue-list>0</include-clue-list>
+<enter-caption>Enter</enter-caption>
+<include-hint>0</include-hint>
+<case-sensitive>0</case-sensitive>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<separate-javascript-file>0</separate-javascript-file>
+</jcross>
+
+<global>
+<your-score-is>TU PUNTAJE ES</your-score-is>
+<check-caption>Check</check-caption>
+<ok-caption>OK</ok-caption>
+<hint-caption>Hint</hint-caption>
+<keypad-characters></keypad-characters>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<next-ex-caption>=&amp;#x003E;PAGINA SIUGUIENTE</next-ex-caption>
+<back-caption>&amp;#x003C;=PAGINA ANTERIOR</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>0</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#80ff80</page-bg-color>
+<title-color>#000080</title-color>
+<ex-bg-color>#ffff80</ex-bg-color>
+<text-color>#000040</text-color>
+<link-color>#000000</link-color>
+<vlink-color>#000000</vlink-color>
+<nav-bar-color>#8080ff</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jcross-file>
